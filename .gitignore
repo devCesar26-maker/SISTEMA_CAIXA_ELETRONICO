@@ -1,0 +1,10 @@
+# Executável gerado no Linux
+main
+
+# Caso compile no Windows futuramente ou gere outros binários
+*.exe
+*.out
+*.o
+
+# Configurações locais do VS Code (caso sejam geradas dentro da pasta)
+.vscode/
