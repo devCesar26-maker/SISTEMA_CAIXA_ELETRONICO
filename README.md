@@ -1,6 +1,8 @@
 # Sistema de Caixa Eletrônico (POO em C++)
 
-**Aluno:** César de Araújo Oliveira
+**Aluno:** César de Araújo Oliveira    
+
+
 **Curso / Turma:** Ciência da Computação — 2° Semestre
 
 Simulador de caixa eletrônico desenvolvido em C++ com foco na aplicação prática dos pilares da Programação Orientada a Objetos: **abstração, encapsulamento, herança e polimorfismo**.
